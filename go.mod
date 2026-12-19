@@ -2,7 +2,7 @@ module github.com/kubewarden/go-wasi-policy-template
 
 go 1.25
 
-toolchain go1.27.4
+toolchain go1.27.5
 
 require (
 	github.com/deckarep/golang-set/v3 v3.0.0
